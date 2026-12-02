@@ -1192,6 +1192,9 @@
 /* =========================================
    EXPEDIENTE
    ========================================= */
+/* =========================================
+   EXPEDIENTE (REDISEÑADO)
+   ========================================= */
 #sempiternus-expediente {
   width: 780px;
   margin: 15px auto;
@@ -1218,26 +1221,27 @@
 }
 
 /* Cabecera del personaje */
-position: relative;
+.sempt-exp-title {
+  position: relative;
   z-index: 1;
-  height: 68px;
-  padding: 0 24px 0 116px;
+  height: 76px;
+  padding: 0 25px 0 122px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
   gap: 5px;
+  line-height: 120%;
   overflow: hidden;
 }
 .sempt-exp-title::after {
   content: "Sempiternus";
   position: absolute;
   right: 18px;
-  bottom: -12px;
+  bottom: -14px;
   z-index: -1;
   font-family: 'Lemonglory', var(--fnt-title);
-  font-size: 3.8rem;
-  line-height: 1;
+  font-size: 4.4rem;
   text-transform: uppercase;
   color: var(--bckg-3);
   opacity: .35;
@@ -1247,9 +1251,9 @@ position: relative;
   position: absolute;
   left: 0;
   top: 0;
-  width: 98px;
+  width: 102px;
   height: 100%;
-  padding-right: 8px;
+  padding-right: 10px;
   box-sizing: border-box;
   display: flex;
   align-items: center;
@@ -1257,15 +1261,14 @@ position: relative;
   background: var(--grd);
   border-right: var(--brd);
   border-radius: 0 100px 100px 0;
-  font-size: 1.75rem;
+  font-size: 1.85rem;
   color: #fafafa;
   text-shadow: 1px 1px #0004;
 }
 .sempt-exp-title.icon-grupo > b {
   font-family: var(--fnt-title);
   font-weight: 300;
-  font-size: 1.45rem;
-  line-height: 1;
+  font-size: 1.85rem;
   color: var(--accent);
   text-shadow: var(--txsh);
 }
@@ -1283,7 +1286,7 @@ position: relative;
   line-height: 1;
   letter-spacing: 1.4px;
   color: var(--ctext);
-  opacity: .75;
+  opacity: .78;
   text-shadow: var(--txsh);
 }
 .sempt-exp-title.icon-grupo > span::before {
@@ -1384,25 +1387,25 @@ position: relative;
 .sempt-expt-title {
   position: relative;
   z-index: 1;
-  width: 115px;
-  min-width: 115px;
-  padding: 16px 12px;
+  width: 135px;
+  min-width: 135px;
+  padding: 18px 14px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 10px;
   background: var(--bckg-1);
   font-family: var(--fnt-title);
   text-transform: lowercase;
   text-align: center;
   hyphens: none;
-  line-height: 115%;
+  line-height: 120%;
 }
 .sempt-expt-title > i {
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1410,28 +1413,27 @@ position: relative;
   border: var(--brd);
   border-radius: 100%;
   color: #fafafa;
-  font-size: 1rem;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, .2);
+  font-size: 1.1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .25);
 }
 .sempt-expt-title > span {
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 300;
   color: var(--accent);
   text-shadow: var(--txsh);
 }
 .sempt-expt-x {
   width: -webkit-fill-available;
-  max-height: 340px;
+  max-height: 360px;
   padding: 20px 24px;
   box-sizing: border-box;
-  font-family: var(--fnt-text, 'Inter', sans-serif);
+  font-family: 'Inter', sans-serif;
   font-size: .78rem;
-  line-height: 148%;
+  line-height: 150%;
   text-align: justify;
   hyphens: auto;
   overflow: auto;
 }
-
 /* =========================================
    MEDALLERO Y RETOS
    ========================================= */
