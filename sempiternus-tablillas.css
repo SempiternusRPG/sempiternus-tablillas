@@ -1218,27 +1218,26 @@
 }
 
 /* Cabecera del personaje */
-.sempt-exp-title {
-  position: relative;
+position: relative;
   z-index: 1;
-  height: 76px;
-  padding: 0 25px 0 122px;
+  height: 68px;
+  padding: 0 24px 0 116px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
-  gap: 4px;
-  line-height: 120%;
+  gap: 5px;
   overflow: hidden;
 }
 .sempt-exp-title::after {
   content: "Sempiternus";
   position: absolute;
   right: 18px;
-  bottom: -14px;
+  bottom: -12px;
   z-index: -1;
   font-family: 'Lemonglory', var(--fnt-title);
-  font-size: 4.4rem;
+  font-size: 3.8rem;
+  line-height: 1;
   text-transform: uppercase;
   color: var(--bckg-3);
   opacity: .35;
@@ -1248,9 +1247,9 @@
   position: absolute;
   left: 0;
   top: 0;
-  width: 102px;
+  width: 98px;
   height: 100%;
-  padding-right: 10px;
+  padding-right: 8px;
   box-sizing: border-box;
   display: flex;
   align-items: center;
@@ -1258,39 +1257,41 @@
   background: var(--grd);
   border-right: var(--brd);
   border-radius: 0 100px 100px 0;
-  font-size: 1.85rem;
+  font-size: 1.75rem;
   color: #fafafa;
   text-shadow: 1px 1px #0004;
 }
 .sempt-exp-title.icon-grupo > b {
   font-family: var(--fnt-title);
   font-weight: 300;
-  font-size: 1.85rem;
+  font-size: 1.45rem;
+  line-height: 1;
   color: var(--accent);
   text-shadow: var(--txsh);
 }
 .sempt-exp-title.icon-grupo > span {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 2px 10px;
-  background: var(--bckg-1);
-  border: var(--brd);
-  border-radius: 20px;
+  gap: 8px;
+  padding: 0;
+  background: transparent;
+  border: none;
   text-transform: uppercase;
+  font-family: 'Inter', sans-serif;
   font-weight: 700;
-  font-size: .64rem;
-  letter-spacing: 1px;
+  font-size: .66rem;
+  line-height: 1;
+  letter-spacing: 1.4px;
   color: var(--ctext);
+  opacity: .75;
   text-shadow: var(--txsh);
 }
 .sempt-exp-title.icon-grupo > span::before {
   content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
   background: var(--accent);
-  box-shadow: 0 0 6px var(--accent);
 }
 
 /* Bloque central: Foto + Datos */
@@ -1383,25 +1384,25 @@
 .sempt-expt-title {
   position: relative;
   z-index: 1;
-  width: 145px;
-  min-width: 145px;
-  padding: 20px 16px;
+  width: 115px;
+  min-width: 115px;
+  padding: 16px 12px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 8px;
   background: var(--bckg-1);
   font-family: var(--fnt-title);
   text-transform: lowercase;
   text-align: center;
   hyphens: none;
-  line-height: 125%;
+  line-height: 115%;
 }
 .sempt-expt-title > i {
-  width: 48px;
-  height: 48px;
+  width: 38px;
+  height: 38px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1409,24 +1410,25 @@
   border: var(--brd);
   border-radius: 100%;
   color: #fafafa;
-  font-size: 1.2rem;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, .25);
+  font-size: 1rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .2);
 }
 .sempt-expt-title > span {
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   font-weight: 300;
   color: var(--accent);
   text-shadow: var(--txsh);
 }
 .sempt-expt-x {
   width: -webkit-fill-available;
-  max-height: 380px;
-  padding: 12px 16px;
+  max-height: 340px;
+  padding: 20px 24px;
   box-sizing: border-box;
-  font-family: 'Inter', sans-serif;
-  font-size: .88rem;
-  line-height: 110%;
+  font-family: var(--fnt-text, 'Inter', sans-serif);
+  font-size: .78rem;
+  line-height: 148%;
   text-align: justify;
+  hyphens: auto;
   overflow: auto;
 }
 
