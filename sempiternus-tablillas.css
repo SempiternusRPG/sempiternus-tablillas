@@ -1065,42 +1065,84 @@
    TEXTO ADMINISTRACIÓN
    ========================================= */
 .sempt-txadm {
-  width: 360px;
-  margin: 0 auto;
-  padding: 15px;
+  width: 440px;
+  margin: 15px auto;
+  padding: 10px;
   box-sizing: border-box;
   background: var(--bckg-3);
   border: var(--brd);
-  border-radius: var(--brd-r-2);
-  box-shadow: 0 5px 0 var(--accent);
+  border-radius: var(--brd-r);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
 }
 .sempt-txadm > div {
   position: relative;
   z-index: 1;
-  padding: 30px;
-  background: var(--bckg-2);
+  padding: 24px 26px 24px 30px;
+  background: var(--bckg-1);
   border: var(--brd);
-  border-radius: calc(var(--brd-r-2) - 10px);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--brd-r-2);
+  box-shadow: 0 4px 0 hsl(from var(--accent) h s l / .45);
+  overflow: hidden;
+}
+.sempt-txadm > div::after {
+  content: "Sempiternus";
+  position: absolute;
+  right: 12px;
+  bottom: -10px;
+  z-index: -1;
+  font-family: 'Lemonglory', var(--fnt-title);
+  font-size: 3.2rem;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--bckg-3);
+  opacity: .35;
+  pointer-events: none;
+}
+.sempt-txadm-tx {
+  position: relative;
+  z-index: 1;
+  padding-left: 56px;
 }
 .sempt-txadm-tx > i {
   position: absolute;
-  bottom: 0;
   left: 0;
-  z-index: -1;
-  font-size: 6rem;
-  color: var(--cicon);
-  opacity: .6;
+  top: 2px;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--grd);
+  border: var(--brd);
+  border-radius: 12px;
+  color: #fafafa;
+  font-size: 1.15rem;
+  text-shadow: 1px 1px #0004;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .22);
 }
 .sempt-txadm-tx > div {
-  padding-bottom: 10px;
-  font-family: 'Poppins';
-  font-size: 1rem;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: var(--brd);
+  font-family: 'Poppins', sans-serif;
+  font-size: .92rem;
+  line-height: 125%;
+  color: var(--accent);
   text-shadow: var(--txsh);
 }
 .sempt-txadm-tx > div > b,
 .sempt-txadm-tx > div > strong {
-  font-weight: 600;
+  font-weight: 700;
   font-style: italic;
+}
+.sempt-txadm-tx > span {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: .78rem;
+  line-height: 150%;
+  color: var(--ctext);
+  text-align: justify;
 }
 
 /* =========================================
