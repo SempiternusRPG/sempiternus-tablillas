@@ -1276,11 +1276,12 @@
 .sempt-exp-title::after {
   content: "Sempiternus";
   position: absolute;
-  right: 18px;
-  bottom: -14px;
+  right: 16px;
+  bottom: -10px;
   z-index: -1;
   font-family: 'Lemonglory', var(--fnt-title);
-  font-size: 4.4rem;
+  font-size: 3.2rem;
+  line-height: 1;
   text-transform: uppercase;
   color: var(--bckg-3);
   opacity: .35;
