@@ -12,6 +12,7 @@
   width: 500px;
   margin: 10px auto;
   padding: 10px;
+  box-sizing: border-box;
   background: var(--bckg-2);
   border: var(--brd);
   border-radius: var(--brd-r);
@@ -156,6 +157,7 @@
   height: 175px;
   margin: 10px auto;
   padding: 10px;
+  box-sizing: border-box;
   background: var(--grd);
   border: var(--brd);
   outline: 10px solid var(--bckg-3);
@@ -577,6 +579,7 @@
   width: 582px;
   margin: 10px auto;
   padding: 10px;
+  box-sizing: border-box;
   background: var(--bckg-3);
   border: var(--brd);
   border-radius: var(--brd-r-2);
@@ -624,6 +627,7 @@
 .sempt-baulc-contacto {
   height: 53px;
   padding: 15px 5px;
+  box-sizing: border-box;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -649,6 +653,7 @@
   width: 450px;
   margin: 10px auto;
   padding: 15px;
+  box-sizing: border-box;
   background: var(--bckg-3);
   border: var(--brd);
   border-radius: var(--brd-r-2);
@@ -839,6 +844,7 @@
   width: 540px;
   margin: 10px auto;
   padding: 10px;
+  box-sizing: border-box;
   background: var(--bckg-3);
   border: var(--brd);
   border-radius: var(--brd-r-2);
@@ -1199,6 +1205,7 @@
 .sempiternus-af-texto {
   max-height: 300px;
   padding: 30px;
+  box-sizing: border-box;
   background: var(--bckg-2);
   border: var(--brd);
   border-radius: calc(var(--brd-r-2) - 5px);
@@ -1207,6 +1214,7 @@
 .sempiternus-af-botones {
   height: 200px;
   padding: 20px;
+  box-sizing: border-box;
   background: var(--bckg-2);
   border: var(--brd);
   border-radius: calc(var(--brd-r-2) - 5px);
@@ -1230,11 +1238,9 @@
   text-align: center;
   text-shadow: var(--txsh);
 }
+
 /* =========================================
-   EXPEDIENTE 
-   ========================================= */
-/* =========================================
-   EXPEDIENTE (REDISEÑADO)
+   EXPEDIENTE
    ========================================= */
 #sempiternus-expediente {
   width: 780px;
@@ -1258,8 +1264,6 @@
   border: var(--brd);
   border-radius: calc(var(--brd-r-2) - 4px);
 }
-
-/* Cabecera del personaje */
 .sempt-exp-title {
   position: relative;
   z-index: 1;
@@ -1336,8 +1340,6 @@
   border-radius: 2px;
   background: var(--accent);
 }
-
-/* Bloque central: Foto + Datos */
 .sempt-exp-datos.sinbr {
   display: grid;
   grid-template-columns: 400px auto;
@@ -1360,8 +1362,6 @@
 .sempt-exp-imagen:hover {
   border-color: var(--accent);
 }
-
-/* Píldoras de información */
 .sempt-expd-datos.sinbr {
   display: flex;
   flex-direction: column;
@@ -1409,8 +1409,6 @@
   color: var(--ctext);
   text-shadow: var(--txsh);
 }
-
-/* Bloques de texto (Historia / Otros datos) */
 .sempt-exp-texto {
   display: flex;
   overflow: hidden;
@@ -1474,6 +1472,7 @@
   hyphens: auto;
   overflow: auto;
 }
+
 /* =========================================
    MEDALLERO Y RETOS
    ========================================= */
@@ -1613,4 +1612,229 @@
   font-weight: 800;
   border-bottom: 2px solid var(--accent);
   text-shadow: var(--txsh);
+}
+
+/* =========================================
+   TABLILLA DE ROL PANEL
+   ========================================= */
+.sempt-tbrol-panel {
+  width: 680px;
+  max-width: 100%;
+  margin: 16px auto;
+  padding: 10px;
+  box-sizing: border-box;
+  background: var(--bckg-3);
+  border: var(--brd);
+  border-radius: var(--brd-r);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .28);
+}
+.sempt-tbrol-p-inner {
+  background: color-mix(in srgb, var(--bckg-1) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border: var(--brd);
+  border-radius: var(--brd-r-2);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.sempt-tbrol-p-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 18px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 18%, var(--bckg-2)) 0%, var(--bckg-2) 75%);
+  border-bottom: var(--brd);
+  box-sizing: border-box;
+}
+.sempt-tbrol-p-id {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1 1 280px;
+  min-width: 0;
+}
+.sempt-tbrol-p-id > i {
+  width: 68px;
+  height: 68px;
+  min-width: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--accent) 18%, var(--bckg-1));
+  border: 1.5px solid color-mix(in srgb, var(--accent) 65%, transparent);
+  border-radius: 18px;
+  color: var(--accent) !important;
+  font-size: 2.15rem !important;
+  line-height: 1;
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.sempt-tbrol-p-id > div {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.sempt-tbrol-p-id b {
+  font-family: var(--fnt-title);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1.6rem;
+  line-height: 1.15;
+  color: var(--accent);
+  text-shadow: var(--txsh);
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.sempt-tbrol-p-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.sempt-tbrol-p-tags > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: color-mix(in srgb, var(--bckg-1) 82%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  border-radius: var(--brd-r-2);
+  font-family: var(--fnt-text, 'Inter', sans-serif);
+  font-size: .62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .7px;
+  color: var(--ctext);
+  white-space: nowrap;
+}
+.sempt-tbrol-p-tags > span > i {
+  color: var(--accent);
+  font-size: .75rem;
+}
+.sempt-tbrol-p-grid {
+  display: grid;
+  grid-template-columns: 1fr 215px;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+.sempt-tbrol-p-txt {
+  max-height: 460px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 20px 24px;
+  background: color-mix(in srgb, var(--bckg-2) 84%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ctext) 9%, transparent);
+  border-radius: var(--brd-r-2);
+  font-family: var(--fnt-text, 'Inter', sans-serif);
+  font-size: .86rem;
+  line-height: 1.65;
+  color: var(--ctext);
+  text-align: justify;
+  white-space: pre-line;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent) 65%, transparent) transparent;
+  box-sizing: border-box;
+}
+.sempt-tbrol-p-txt::-webkit-scrollbar {
+  width: 4px;
+}
+.sempt-tbrol-p-txt::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sempt-tbrol-p-txt::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--accent) 65%, transparent);
+  border-radius: 999px;
+}
+.sempt-tbrol-p-side {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+}
+.sempt-tbrol-p-meta-top {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.sempt-tbrol-p-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 12px;
+  background: color-mix(in srgb, var(--bckg-2) 88%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  border-radius: var(--brd-r-2);
+  box-sizing: border-box;
+}
+.sempt-tbrol-p-card > i {
+  color: var(--accent);
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+.sempt-tbrol-p-card > div {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sempt-tbrol-p-card b {
+  font-family: var(--fnt-text, 'Inter', sans-serif);
+  font-size: .76rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--ctext);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sempt-tbrol-p-card span {
+  font-family: var(--fnt-text, 'Inter', sans-serif);
+  font-size: .55rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  color: var(--accent);
+}
+.sempt-tbrol-p-pic {
+  flex: 1;
+  min-height: 155px;
+  padding: 7px;
+  background: color-mix(in srgb, var(--accent) 12%, var(--bckg-2));
+  border: 2px solid color-mix(in srgb, var(--accent) 65%, transparent);
+  border-radius: var(--brd-r-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.sempt-tbrol-p-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: calc(var(--brd-r-2) - 4px);
+  display: block;
+}
+@media (max-width: 640px) {
+  .sempt-tbrol-p-grid {
+    grid-template-columns: 1fr;
+  }
+  .sempt-tbrol-p-meta-top {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .sempt-tbrol-p-card {
+    flex: 1 1 140px;
+  }
+  .sempt-tbrol-p-pic {
+    flex: 1 1 100%;
+    height: 150px;
+  }
 }
