@@ -157,7 +157,6 @@
   height: 175px;
   margin: 10px auto;
   padding: 10px;
-  box-sizing: border-box;
   background: var(--grd);
   border: var(--brd);
   outline: 10px solid var(--bckg-3);
