@@ -1476,143 +1476,224 @@
    MEDALLERO Y RETOS
    ========================================= */
 .sempt-medallero-pj.sinbr {
-  width: 700px;
-  margin: 10px auto;
-  padding: 10px 10px 15px;
+  width: 720px;
+  max-width: 100%;
+  margin: 15px auto;
+  padding: 16px;
   box-sizing: border-box;
   display: grid;
-  gap: 15px;
-  background: var(--bckg-3);
-  border: var(--brd);
-  border-radius: var(--brd-r-2);
+  gap: 18px;
+  background: color-mix(in srgb, var(--bckg-3) 82%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-radius: var(--brd-r);
 }
+
 .sempt-medalla-modulo {
-  padding: 10px;
+  padding: 14px 16px 16px;
   display: grid;
-  gap: 5px;
-  background: var(--bckg-1);
-  border: var(--brd);
-  border-radius: calc(var(--brd-r-2) - 5px);
-  box-shadow: 0 5px hsl(from var(--accent) h s l / .5);
-}
-.sempt-medalla-modulo > * {
-  background: var(--bckg-2);
-  border: var(--brd);
+  gap: 12px;
+  background: color-mix(in srgb, var(--bckg-1) 80%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, .06);
   border-radius: var(--brd-r-2);
 }
+
+.sempt-medalla-modulo > * {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+/* Título limpio, sin barrita a la izquierda */
 .sempt-md-title {
-  padding: 20px;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  padding: 2px 4px 10px;
+  text-align: left;
   font-family: var(--fnt-title);
-  font-weight: 200;
-  font-size: 1.5rem;
+  font-weight: 300;
+  font-size: 1.55rem;
+  line-height: 1.1;
   color: var(--accent);
   text-shadow: var(--txsh);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
 }
+
+.sempt-md-title::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* Grilla flexible de medallas (se estira si hay 2 o 3) */
 .sempt-medalla-modulo .smp-medallas.sinbr {
-  padding: 10px;
+  padding: 2px 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 10px;
 }
+
 .sempt-md-sd {
   flex-grow: 1;
-  padding: 20px 15px;
+  padding: 16px 12px 14px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  border: var(--brd);
+  border: 1px solid rgba(255, 255, 255, .06);
   border-radius: var(--brd-r-2);
   overflow: hidden;
+  transition: background .25s ease, border-color .25s ease;
 }
+
 .sempt-medalla-modulo .smp-medallas.sinbr .sempt-md-sd {
-  width: calc((100% - 20px) / 5);
+  width: calc((100% - 40px) / 5);
+  min-width: 118px;
   box-sizing: border-box;
-  background: var(--bckg-1);
+  background: color-mix(in srgb, var(--bckg-2) 78%, transparent);
 }
+
+.sempt-medalla-modulo .smp-medallas.sinbr .sempt-md-sd:hover {
+  background: color-mix(in srgb, var(--accent) 10%, var(--bckg-2));
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
 .smp-medallas.sinbr > div img,
-.sempt-md-ds > img {
-  width: 35px;
-}
 .sempt-md-sd > img {
-  padding: 15px;
-  background: var(--bckg-3);
-  border: var(--brd);
-  border-radius: var(--brd-r-2);
+  width: 65px !important;
+  height: 65px !important;
+  max-width: none !important;
+  object-fit: contain;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  transition: transform .25s ease;
 }
+
+.sempt-medalla-modulo .smp-medallas.sinbr .sempt-md-sd:hover > img {
+  transform: scale(1.04);
+}
+
 .sempt-md-sd > b {
+  font-family: var(--fnt-text);
   text-transform: uppercase;
-  font-size: .7rem;
+  font-size: .68rem;
   font-weight: 700;
   letter-spacing: .5px;
   text-align: center;
-  line-height: 100%;
+  line-height: 120%;
   hyphens: none;
-  color: var(--color-text);
+  color: var(--ctext);
   text-shadow: var(--txsh);
 }
+
 .sempt-medalla-modulo .smp-medalla-regalos {
-  padding: 10px;
+  padding: 2px 0;
   display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
+  flex-direction: column;
+  gap: 10px;
 }
+
 .sempt-medalla-modulo .smp-medalla-regalos > div {
-  width: calc((100% - 5px) / 2);
-  height: 120px;
-  flex-grow: 1;
+  width: 100%;
+  min-height: 100px;
+  height: auto;
+  flex-grow: 0;
 }
+
 .sempt-md-ds {
-  padding-left: 20px;
+  padding: 14px 20px;
   box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: flex-start;
   gap: 20px;
-  background: var(--bckg-3);
-  border: var(--brd);
+  background: color-mix(in srgb, var(--bckg-2) 78%, transparent);
+  border: 1px solid rgba(255, 255, 255, .06);
   border-radius: var(--brd-r-2);
   overflow: hidden;
+  transition: background .25s ease, border-color .25s ease;
 }
+
+.sempt-md-ds:hover {
+  background: color-mix(in srgb, var(--accent) 8%, var(--bckg-2));
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.sempt-md-ds > img {
+  width: 70px !important;
+  min-width: 70px !important;
+  height: 70px !important;
+  max-width: none !important;
+  object-fit: contain;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  transition: transform .25s ease;
+}
+
+.sempt-md-ds:hover > img {
+  transform: scale(1.04);
+}
+
 .sempt-mdds-x {
-  width: -webkit-fill-available;
-  height: 100%;
-  padding: 15px;
+  width: 100%;
+  height: auto;
+  padding: 0;
   box-sizing: border-box;
-  background: var(--bckg-1);
-  border-left: var(--brd);
-  overflow: auto;
+  background: transparent;
+  border: none;
+  font-family: var(--fnt-text);
+  font-size: .86rem;
+  font-style: normal;
+  line-height: 155%;
+  color: var(--ctext);
+  overflow: visible;
 }
+
+.sempt-mdds-x i,
+.sempt-mdds-x em {
+  font-style: normal;
+}
+
+/* Retos */
 .smp-retos.sinbr {
-  padding: 10px;
+  padding: 2px 0;
 }
+
 .smp-retos.sinbr > div {
-  padding: 20px;
-  background: var(--bckg-1);
-  border: var(--brd);
+  padding: 16px 20px;
+  background: color-mix(in srgb, var(--bckg-2) 78%, transparent);
+  border: 1px solid rgba(255, 255, 255, .06);
+  border-left: 3px solid var(--accent);
   border-radius: var(--brd-r-2);
 }
+
 .smp-retos.sinbr > div > div {
-  margin-top: 20px;
-  padding-left: 15px;
-  border-left: 5px solid var(--accent);
+  margin-top: 12px;
+  padding-left: 14px;
+  border-left: 2px solid color-mix(in srgb, var(--accent) 50%, transparent);
 }
+
 .smp-retos.sinbr > div > span {
   padding-right: 10px;
   font-weight: 700;
-  color: var(--ctext);
-  text-shadow: var(--txsh);
-}
-.smp-retos.sinbr > div > b {
-  text-transform: uppercase;
-  font-size: .78rem;
-  font-weight: 800;
-  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
   text-shadow: var(--txsh);
 }
 
+.smp-retos.sinbr > div > b {
+  text-transform: uppercase;
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  text-shadow: var(--txsh);
+}
 /* =========================================
    TABLILLA DE ROL PANEL
    ========================================= */
