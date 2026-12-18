@@ -1475,6 +1475,7 @@
 /* =========================================
    MEDALLERO Y RETOS
    ========================================= */
+
 .sempt-medallero-pj.sinbr {
   width: 720px;
   max-width: 100%;
@@ -1507,7 +1508,6 @@
   border-radius: 0;
 }
 
-/* Título limpio, sin barrita a la izquierda */
 .sempt-md-title {
   display: flex;
   align-items: center;
@@ -1527,7 +1527,6 @@
   display: none !important;
 }
 
-/* Grilla flexible de medallas (se estira si hay 2 o 3) */
 .sempt-medalla-modulo .smp-medallas.sinbr {
   padding: 2px 0;
   display: flex;
@@ -1563,8 +1562,8 @@
 
 .smp-medallas.sinbr > div img,
 .sempt-md-sd > img {
-  width: 65px !important;
-  height: 65px !important;
+  width: 50px !important;
+  height: 50px !important;
   max-width: none !important;
   object-fit: contain;
   padding: 0;
@@ -1593,25 +1592,25 @@
 
 .sempt-medalla-modulo .smp-medalla-regalos {
   padding: 2px 0;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 10px;
 }
 
 .sempt-medalla-modulo .smp-medalla-regalos > div {
   width: 100%;
-  min-height: 100px;
+  min-height: 106px;
   height: auto;
   flex-grow: 0;
 }
 
 .sempt-md-ds {
-  padding: 14px 20px;
+  padding: 14px 16px;
   box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  gap: 20px;
+  gap: 16px;
   background: color-mix(in srgb, var(--bckg-2) 78%, transparent);
   border: 1px solid rgba(255, 255, 255, .06);
   border-radius: var(--brd-r-2);
@@ -1623,10 +1622,11 @@
   background: color-mix(in srgb, var(--accent) 8%, var(--bckg-2));
   border-color: color-mix(in srgb, var(--accent) 45%, transparent);
 }
+
 .sempt-md-ds > img {
-  width: 70px !important;
-  min-width: 70px !important;
-  height: 70px !important;
+  width: 50px !important;
+  min-width: 50px !important;
+  height: 50px !important;
   max-width: none !important;
   object-fit: contain;
   padding: 0;
@@ -1648,9 +1648,9 @@
   background: transparent;
   border: none;
   font-family: var(--fnt-text);
-  font-size: .86rem;
+  font-size: .82rem;
   font-style: normal;
-  line-height: 155%;
+  line-height: 145%;
   color: var(--ctext);
   overflow: visible;
 }
